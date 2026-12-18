@@ -1,11 +1,11 @@
 {
- "version": "2cafcd5b0ca16fa0",
+ "version": "0c70810db97d82b5",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-CiSqBUiV.js",
+   "path": "assets/browser-zHe8bLT5.js",
    "size": 25776,
-   "sha256": "dbee1b2d9ee75b51eb12bfc5c205b11612c4c6c01e56cbbfb3b1cbf4810c061f"
+   "sha256": "49442dc697f7c0b56aa45cf07b39476d38c792219134d02e0ab417dbbabeccdc"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-CO5E2GpP.js",
+   "path": "assets/esm-DW7HXaV9.js",
    "size": 328,
-   "sha256": "5026d222ae478f5abd7c987ae4acf7829f6bc927659c5517f8425dbc3ababbdb"
+   "sha256": "3f74fc9002350216ccd241d1d0727fed73c194bff8ae2b6e238f0dafa9297f88"
   },
   {
    "path": "assets/index-CuTh0Kox.css",
@@ -28,14 +28,14 @@
    "sha256": "886f87b34d0e874f5e7b6f8bff583898b6afa3a903ea35380864149f02f34341"
   },
   {
-   "path": "assets/index-E2v42vs4.js",
-   "size": 1397760,
-   "sha256": "3211ce063c1c7fc4ae759ca89f016646e4a42ad80dc6875a348218dfd5ccc3ed"
+   "path": "assets/index-twAlg_9e.js",
+   "size": 1417218,
+   "sha256": "1110cd3235e7b49f9a86b144e6a47211b02858ef79a34e69e9a69604e93138b7"
   },
   {
-   "path": "assets/web-DzX78RKj.js",
+   "path": "assets/web-t0_jghC4.js",
    "size": 842,
-   "sha256": "92bcd31bfa4d4acce18f031516adf4a77f6d37cf9b924184d9b96d6e979c23ec"
+   "sha256": "7225c10b2438fdb2c69358e845b7e1f9f0e3ae158dadae5678da58d1712759a5"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1133,
-   "sha256": "2d4dd477cb4f56dabd64d52eb69442274b9617672dc4e1ef537dd29c0ee0491e"
+   "sha256": "f0672b9e8fd04e09dcb090de4bf2b8966caa2f6d1adaaf12e0046a237d6485d2"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30132,
-   "sha256": "9c7fa8e8e97ba153f37646745b5230957a78bfb661084ef085122030b791ad07"
+   "sha256": "3485c5bc7c56cd5a2fec802877466a69f2bce831ca15eefc5ba1f7127d667c3e"
   }
  ]
 }
