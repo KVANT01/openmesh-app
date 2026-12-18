@@ -1,11 +1,11 @@
 {
- "version": "3a142dae6805f57b",
+ "version": "06756218b2ec0ce6",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-OjwGMvqy.js",
+   "path": "assets/browser-CPWWVBUn.js",
    "size": 25776,
-   "sha256": "c258785c3ff0a4dd5422c4973bef87886c1a65e7b1964ef8e90f683c5c7b42a3"
+   "sha256": "0fe13495bc694384c159c30bd94736afd23a7c33dddc47db896700df000411db"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-jU0PY_qt.js",
+   "path": "assets/esm-CQZOvKDf.js",
    "size": 328,
-   "sha256": "75456d8a470304c0333526b81067cca066aafe1e346da7c27d9f9a80b7f42ff2"
+   "sha256": "f138c5696042dbcb0e68cfe48a0e0582a64e37c692355c1e1c7a5c8b4749c702"
   },
   {
    "path": "assets/index-BkPMmAHq.css",
@@ -28,14 +28,14 @@
    "sha256": "1058c4c4b12748ecc3ce4f19fa5b72ce4c6d9a5a34971ca4498a1402b2e18abe"
   },
   {
-   "path": "assets/index-DRBscJjW.js",
-   "size": 1252568,
-   "sha256": "cbd3a5f7ee0e4631afac92ebd709404e9466f46d42bb5b204968b7fbc5817203"
+   "path": "assets/index-Cy2Liu-E.js",
+   "size": 1253263,
+   "sha256": "b2261791bdb5b74f309fd773e21d6d3145ae99ae255f2bd76005f652fc385f92"
   },
   {
-   "path": "assets/web-Bi-790zZ.js",
+   "path": "assets/web-Cr-jAp23.js",
    "size": 842,
-   "sha256": "1d2ae4757198ccf8d75f905948a9a8120985f08bb3b3bfdd2e88391becf5d68c"
+   "sha256": "4453d96c358ebd9f70d5bfdd42c037b8b105e5045b2022d628b75c63562aac00"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1133,
-   "sha256": "97cd993294e127532ad52960fa1811dd306bcda8fa2e1af65f1d373a33de0e34"
+   "sha256": "84d1ac558c0c95d7ab79c15a4e96fbf345389ae239dee0db9ea6d2d9335193a6"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 29876,
-   "sha256": "af50e33454d2f76d0a55106d6d93fe1eb93fc84773f1687e2ae5b3603d24361b"
+   "sha256": "4923f4589ea54b897f96b0b22953305ff320a03d0ce9c45533e2dcbcab78d8e7"
   }
  ]
 }
