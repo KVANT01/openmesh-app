@@ -1,21 +1,21 @@
 {
- "version": "8eda8404f4ff9676",
+ "version": "68ebf14130f59a38",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-d1E8B73u.js",
+   "path": "assets/browser-qmCIT96E.js",
    "size": 25776,
-   "sha256": "362421f54765dfaf6988c2bcaa7cd85f82c244478670a9a67d77332264b18bd4"
-  },
-  {
-   "path": "assets/esm-BGiq0PBC.js",
-   "size": 328,
-   "sha256": "269ba552779e219c11847e12b0e6d2b3ebf020843ea98c1cb706a1adcaab2417"
+   "sha256": "f4f33b630406a39cc337c5af8521c674777f9f1fa8c138c80437b7b7ab3bbbed"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
    "size": 27122,
    "sha256": "082b52910950a2729b24a723a5688fb9a6d461482d7076becf932b308244bfbe"
+  },
+  {
+   "path": "assets/esm-BZU2OF_1.js",
+   "size": 328,
+   "sha256": "313c54928b990753ba1e847755a15bee176daf39a574a9f90c978230f73ee7b0"
   },
   {
    "path": "assets/esm-CfVhJv_b.js",
@@ -28,14 +28,14 @@
    "sha256": "b944213065781e90a343e786953d8855cad5db71f00cf3fa0642b0610d16a8b8"
   },
   {
-   "path": "assets/index-CzdVcIKI.js",
-   "size": 1347163,
-   "sha256": "cb7372a3a6bff14529db5bceb8ac77859711e192fa29aa22f7f1782c29e7ec67"
+   "path": "assets/index-jHAXdtiE.js",
+   "size": 1347283,
+   "sha256": "eff63a322b64b101d98b13a54afbd5e38f8f65c83678a6f794736dccdc130ace"
   },
   {
-   "path": "assets/web-BszZj6JL.js",
+   "path": "assets/web-RkzPKqJQ.js",
    "size": 842,
-   "sha256": "58793fd364d5633f5cbfa9155800f3c000b458b8a3276eca33c425c818d1a1de"
+   "sha256": "b7c3badaa3b27100d840e02c38e9b2acbfee1dc625c928c44e457b89809520ac"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1133,
-   "sha256": "e52bfc7bd8ad10557068e6e703a63cb39e867d65b3e7293896a59e02347be776"
+   "sha256": "42fe32211fdb3ec661a4d1cc56ff7c0ac2b3f418e15cb14330f91dae75cc5ca2"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30006,
-   "sha256": "2d12d581b6f6ecd8cbdde1c5b401bbbe9f977d81ed53cc4b5aaa6b1c65cf66ef"
+   "sha256": "1602ccec1c1c11fc120febd8a4c22a0a7c1ab33d25657a7b06780e5e37656aa4"
   }
  ]
 }
