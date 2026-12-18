@@ -1,16 +1,11 @@
 {
- "version": "1f9fce478dd1e2c6",
+ "version": "37e112bad880d05c",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-a1ua11vh.js",
+   "path": "assets/browser-CywCLhwq.js",
    "size": 25776,
-   "sha256": "b1ac7bd926dbd9c550a1f06ddd3c87626bbf76513b873a01c6cb46acdb0165d7"
-  },
-  {
-   "path": "assets/esm-1NwJ-3wT.js",
-   "size": 328,
-   "sha256": "dbfa8b364de84cf69b8122f7715ce91eabdfa00630af3e83ee05912a10808d73"
+   "sha256": "89e382a89bfe28178bb5e4ea2ce711adea685ed645507e5ac6cc21577730996a"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -23,9 +18,14 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/index-CV54Y-91.js",
-   "size": 1567493,
-   "sha256": "f39c68d03e021b5d552ff1834c742ad427dd0feeed9db83ac1c7eee094caf032"
+   "path": "assets/esm-DC_jX4PL.js",
+   "size": 328,
+   "sha256": "67c425fc30f4a59d0b16ed760c11d8e81bc31ebbd7ff8f12b52811fd62848e65"
+  },
+  {
+   "path": "assets/index-B5Tx9oR9.js",
+   "size": 1567756,
+   "sha256": "3098a35098b588cc03e9ac31fde3ba58474c880f2153a66d069b249af07097f5"
   },
   {
    "path": "assets/index-l0DJflB9.css",
@@ -33,9 +33,9 @@
    "sha256": "9bd92eaab8160279c0cb5fcfe8980d150b1162c7a9c884b3a4742a8deb2b95c8"
   },
   {
-   "path": "assets/web-CIRw1Oua.js",
+   "path": "assets/web-DpY_IxeX.js",
    "size": 842,
-   "sha256": "266f79dfb99999d607db43f31f509659f91379a8a60038c96c768e8387225aea"
+   "sha256": "adc9edfaac7eb9e56c564ad30db046117de24ae1972341e7540abe188837beda"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1133,
-   "sha256": "9fa45bfef562bdd3d9e9970a4cb6b087ffd0586d0cee1a0ea543160471b4cce0"
+   "sha256": "f2d4ddd54beffd1b4e7d60f112ff8962025f7f3926109033610f81921c662552"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30132,
-   "sha256": "d5b51347e1317377f01041e78bc99a31a84c7d84c9152c0de93fc0eba02abf93"
+   "sha256": "277c5f290ed50522deb673508922a2bb68964a13b25db91a246c154b1f43389f"
   }
  ]
 }
