@@ -1,11 +1,11 @@
 {
- "version": "c16cf2623b27c155",
+ "version": "be79c92d5d294493",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-Bgn9Egau.js",
+   "path": "assets/browser-CY2nAcbm.js",
    "size": 25776,
-   "sha256": "a1ab81d8a886eee6a966f86da9a3c90b58f9e5af4519aad5a86aab2addc708f2"
+   "sha256": "f3d48080a43bd8027f5dbec6850520d59b45a8eabb0208b25b18548d0501ab7b"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -13,19 +13,14 @@
    "sha256": "082b52910950a2729b24a723a5688fb9a6d461482d7076becf932b308244bfbe"
   },
   {
-   "path": "assets/esm-CcXfJkSN.js",
-   "size": 328,
-   "sha256": "d65fe8ef926fd0f32b536f0c498cfb76def6cf83a9d72de49b881c3efc3780d6"
-  },
-  {
    "path": "assets/esm-CfVhJv_b.js",
    "size": 416560,
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/index-DLqMLiZk.js",
-   "size": 1567872,
-   "sha256": "0acec72dd35261a5650035feedfd98a1e134a18b7426d7e3534a087d45f7eaf7"
+   "path": "assets/esm-CpdT6cbj.js",
+   "size": 328,
+   "sha256": "e1ddfc289d5ba72f6f09eb6af51e8a8c0e02d6ee57178cf163d2eaa060a0db6d"
   },
   {
    "path": "assets/index-l0DJflB9.css",
@@ -33,9 +28,14 @@
    "sha256": "9bd92eaab8160279c0cb5fcfe8980d150b1162c7a9c884b3a4742a8deb2b95c8"
   },
   {
-   "path": "assets/web-CmRBxCpo.js",
+   "path": "assets/index-zkqimvcW.js",
+   "size": 1568735,
+   "sha256": "65deb6a6143bfb90f42d3a655e0ba6eee2e525e35fb60ce639b75d51a4f0a5e0"
+  },
+  {
+   "path": "assets/web-CRRfhAih.js",
    "size": 842,
-   "sha256": "44de37fa27fceb95a6defcecb37f07dd96a524bd0ec906aa6f256975ccfe9bf1"
+   "sha256": "d5977e18f58d266472295f9954f73dbf574b482ad5d2a80b373b86cca3f189dc"
   },
   {
    "path": "icon-180.png",
@@ -54,8 +54,8 @@
   },
   {
    "path": "index.html",
-   "size": 1133,
-   "sha256": "6526eade5cb89464d4f35e363db2127b2c9bcc76dc34ee3b7c164460fb419845"
+   "size": 1153,
+   "sha256": "370fc275f6eabf57c0f284b0e315d884451fd0c41bca9675af4988f479d66c06"
   },
   {
    "path": "manifest.webmanifest",
@@ -64,13 +64,13 @@
   },
   {
    "path": "openmesh.svg",
-   "size": 429,
-   "sha256": "2d9872cb236d8f8d2c39f8048c322cb3cc830a8c25338cacd796d9ed7e72b7b8"
+   "size": 433,
+   "sha256": "b9dfa97e47794a12e11c61d1d4c9accffbbf9ffa10282d9640f314adb4f148b6"
   },
   {
    "path": "sw.js",
    "size": 30132,
-   "sha256": "49cf1e0769380035e4687784f5e586ec668936700143fd209d7ed5e65bac406e"
+   "sha256": "4872d3e91fb2aefdb0c14865c2ab8c4531742077bc95ce3a718460e88e1ed9ca"
   }
  ]
 }
