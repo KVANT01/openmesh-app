@@ -6,8 +6,8 @@
     "sha256": "0ed65b03833df99523a7d8c93fe347c6499e1577bd0799195a4c3ece2dee994e"
   },
   "windows": {
-    "version": "1.0.107",
-    "url": "https://github.com/KVANT01/openmesh-app/releases/download/windows-latest/OpenMesh-Setup-1.0.107.exe",
-    "sha256": "b3531c76901b6b7bed0c79d867ef850bdcfa3a435441755b7877751dd0b0bcd9"
+    "version": "1.0.108",
+    "url": "https://github.com/KVANT01/openmesh-app/releases/download/windows-latest/OpenMesh-Setup-1.0.108.exe",
+    "sha256": "7a49a0435ae9980f4cff8ed8b89202f14572ca518bf44327bfdf2f66a9acf30f"
   }
 }
