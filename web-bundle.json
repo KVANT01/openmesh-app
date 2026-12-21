@@ -1,11 +1,11 @@
 {
- "version": "99d7935e4ec1bc4f",
+ "version": "aa69e7047195fe27",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-DfFGR6wg.js",
+   "path": "assets/browser-7ncnPzSJ.js",
    "size": 25776,
-   "sha256": "3b29f9be457f86b7f6e8263aa9fe8df414f257f28593bb0fe66a5b11ee1b7f2e"
+   "sha256": "5a5116d80e5917fa200a4b8e975505feae881862dd27fcbf49234197f10e0e22"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-Dn_p1mW_.js",
+   "path": "assets/esm-dlbk1mTj.js",
    "size": 328,
-   "sha256": "b669f8327bf387b797df928826620c4d608270405c7941dee3e91c4a8f4b1e24"
+   "sha256": "10af53a0b751ff5cebc56f06d7eb3140c6be814314c9d447c9195d52c496f6e4"
   },
   {
    "path": "assets/index-A23RkJVa.css",
@@ -28,14 +28,14 @@
    "sha256": "c585e6ae41a88c11232e05b14ca8cd5ce14e210385f5616e478f73710c8c2cc8"
   },
   {
-   "path": "assets/index-CA3dsaKX.js",
-   "size": 1685101,
-   "sha256": "8ba70008be03bb5fcb58cd903759999bbcb9faa6c49f5b9ad6e25e1b49feb78a"
+   "path": "assets/index-BIkExDqC.js",
+   "size": 1684725,
+   "sha256": "ae530c8287a7e61b577b6fa58701082d74c8c3e17d697b938015c7ae844be7ee"
   },
   {
-   "path": "assets/web-Dg4GHrT2.js",
+   "path": "assets/web-CTCBHNMV.js",
    "size": 842,
-   "sha256": "e16a8f0b154a25648b871efb6f5cae647b48885b3cc1d1227764a7ba4508e019"
+   "sha256": "8c0a58d04137d2647acda37e4a624acf370b44d929fb181be2e91d1942734a5f"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "2b7196cb06d743ed57fefbd507e7a9b507404a30aa040cc9ec34e9a6900f8656"
+   "sha256": "b907fb93043d472811cd5e3758ea1807e9b6dce22c1ab9861232bd946a741e4e"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30195,
-   "sha256": "b36b68cef74acce432d2b4e813ddfbed3b9b7682a904eb90c6d39c0ce88f06bc"
+   "sha256": "148e0db9b049cab90ef70dcc5795fba44ec48ef56238a3deba118e02987050e9"
   }
  ]
 }
