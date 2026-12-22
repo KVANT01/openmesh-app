@@ -1,11 +1,11 @@
 {
- "version": "15fa4aec97738c25",
+ "version": "0fb648e16a68e29e",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-TK7yHNqI.js",
+   "path": "assets/browser-BCvIjtij.js",
    "size": 25776,
-   "sha256": "36e348de4d3e8a60c64c28c448a9bfc2de9cc0eceecad4aa56a597ba3831e514"
+   "sha256": "a46eed0ad18859ecdbe176419f8f807526de090eef857973cdff9bcc979c8a4f"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,14 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-DgGd7ZmL.js",
+   "path": "assets/esm-DzG3KH4U.js",
    "size": 328,
-   "sha256": "495a562d10a5ec0fdd871385b3d028b63e66e027401885aa030bf78c5b00b2f1"
+   "sha256": "8f0de2dcd28ef8ac9676d62660e9172caa8fd04eed75890aae11905ceedd7b48"
+  },
+  {
+   "path": "assets/index-C-hpexAc.js",
+   "size": 1732181,
+   "sha256": "430aa6806bd921f601153a878065d3f305bca2880e36b510ec6d84b302840412"
   },
   {
    "path": "assets/index-Ca4X9t0U.css",
@@ -28,14 +33,9 @@
    "sha256": "95708f098c3b1dd0b0078364160f8b31bb89602cc3b165bc95b06cee68bb3079"
   },
   {
-   "path": "assets/index-Dpr-iXyK.js",
-   "size": 1732123,
-   "sha256": "08a51d9607c32fccc9e0b568b08e7dadce10147c48e0c14fa6a398b966c33f4e"
-  },
-  {
-   "path": "assets/web-fIZ-44jI.js",
+   "path": "assets/web-ByECToMK.js",
    "size": 842,
-   "sha256": "2087873090cc098a38965c7e15e9e1e78cbd20567295dd421e6ec60465b183c8"
+   "sha256": "be31f1589a2334f40033fb9c82ff0d2cd70ea518b56af7d76206160cb7d0b348"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "205417b849ca814494be39395fdf0f3671787883862f4818e282fa743906e003"
+   "sha256": "8717c9342a9e2790fd6b3aa083da4a95541fc7f2acd884de2d943bfcef826cfd"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30385,
-   "sha256": "e26720cc719d146f572c7c5488892d01671a609d45abfc9ab72b829f77355673"
+   "sha256": "9a311eedee94f33a43f71da58e0b231543fe6d87ba52d37e448ab9c1cab03c18"
   }
  ]
 }
