@@ -1,11 +1,11 @@
 {
- "version": "8f71d73beaae5c00",
+ "version": "767453012a16f1ad",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-Dmlj74O4.js",
+   "path": "assets/browser-BiWLDmSv.js",
    "size": 25776,
-   "sha256": "8a059de2856d5f9c4481564e3f3fd9bc07fc4bb8d5649d26502e2addad0f718f"
+   "sha256": "9976596631a8f347c00c9c1963ebd3ddcb093616e7ceea7160c47661e4c16a37"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-DbBW2-t5.js",
+   "path": "assets/esm-EX96XHrV.js",
    "size": 328,
-   "sha256": "a9f8a7e891c7998308a978adfc60bd82e48b632f9ebb64cb538cd4d8097ef989"
+   "sha256": "2a6bbe78e5c4e64ae5b641b7bcc902acd0d3894e1711773d138c5e32b34accb7"
   },
   {
    "path": "assets/index-Ca4X9t0U.css",
@@ -28,14 +28,14 @@
    "sha256": "95708f098c3b1dd0b0078364160f8b31bb89602cc3b165bc95b06cee68bb3079"
   },
   {
-   "path": "assets/index-fMXrW6kb.js",
-   "size": 1732556,
-   "sha256": "c5ad124da3d6db78415fd8f4b9afd2c8d43c5cfa70df18d488a36e3c5a744e56"
+   "path": "assets/index-D1uvp3Jh.js",
+   "size": 1732834,
+   "sha256": "712b744d600a11efd2c87e515dc612c290ec842d0954439b16e2e4bd94427c42"
   },
   {
-   "path": "assets/web-Hnat4XoB.js",
+   "path": "assets/web-57IlS2p8.js",
    "size": 842,
-   "sha256": "f47eb2e52dbffbda87873e594414c4f8b00d9f14b67c45a0324a366221807815"
+   "sha256": "f1a98a16bbb27ef18563b5153170c2c3136486049106756a898221be0d54a4af"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "a480ade3928909188a1721d2d0dcc81fa660f87244533e56e3b2fae4d05c1bf0"
+   "sha256": "0de8afbafb3fccdcabd12fac183795dc5ca865433936ebb0c703ee79ba9e2cbd"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30385,
-   "sha256": "76aaaf10b115f7c1cab24763f8c15c60dd4c2ef6e87fd5001ec0ed8116eb7eaf"
+   "sha256": "4bf219a12b1b105e9d1c2ea74c17323193ef8174a8f5e1ffb53e111a0f0f9d28"
   }
  ]
 }
