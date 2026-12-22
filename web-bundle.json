@@ -1,16 +1,16 @@
 {
- "version": "0207cf89aed9bda6",
+ "version": "0bccc54621ac2000",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-EiOsU-Aj.js",
+   "path": "assets/browser-BkoG9SBJ.js",
    "size": 25776,
-   "sha256": "986f55d924b49f97cc1a14ee9dc080e62f721b69ac91bbd4e58d1dfef5fbb983"
+   "sha256": "1736e67d528f05a12a3cfdc87cc8c4893cbc3f07e004d577e6e0b461b9bf135c"
   },
   {
-   "path": "assets/esm-BfO5YFHY.js",
+   "path": "assets/esm-B2LMXJYD.js",
    "size": 328,
-   "sha256": "c348a28753a6dbb354311af6e11a2b6b4a9e8883c16e844b6bbbdd6f759c1e70"
+   "sha256": "9744767b3d1dfc4af47fe6fff1da1baa4afc6d42309b4a76bc8854b93f293b1c"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -23,19 +23,19 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/index-ajSEtF5J.js",
-   "size": 1735334,
-   "sha256": "f500dab3bd6a320f30de5cf16ad8507331956c523181acaeb0cd977711adc252"
-  },
-  {
    "path": "assets/index-Ca4X9t0U.css",
    "size": 162334,
    "sha256": "95708f098c3b1dd0b0078364160f8b31bb89602cc3b165bc95b06cee68bb3079"
   },
   {
-   "path": "assets/web-Cx6sCZOM.js",
+   "path": "assets/index-Cp12aNUF.js",
+   "size": 1737816,
+   "sha256": "a9b974548bcac003d78b876ce6ffc78101d284d2d33529273263a3f1840be54d"
+  },
+  {
+   "path": "assets/web-vq9NQmg2.js",
    "size": 842,
-   "sha256": "d7f59f03236829844b02619a8e864750ebb167b4efa525474cc90faf045c14f0"
+   "sha256": "0f372c60a79e3a1daf0382d061b8ce02bbb72bac5de622f4a00b464cf56cd3d5"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "a28faf3533e62f3dcac9af1782dd8941f1a6ae9f92637c014614611eaeba864a"
+   "sha256": "213d9da3769b2e4b22c7917ae5b8dcb49e2aa69bc5ac1c85f904f611a8dabfd4"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30385,
-   "sha256": "181f5bc2a29ad473cceb9d0fbeb33d798c3cfb017f85aa87c4a3b69c7d8a825c"
+   "sha256": "42fb8f53385d682ac05d8dbf98a9a28fabcfb3ec50f5e96e090a86ecc6265047"
   }
  ]
 }
