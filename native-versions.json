@@ -1,13 +1,13 @@
 {
   "android": {
-    "version": "1.0.129",
-    "versionCode": 129,
-    "url": "https://github.com/KVANT01/openmesh-app/releases/download/android-latest/OpenMesh-1.0.129.apk",
-    "sha256": "45b33e1b238cb110dcfa2b1cbbad43394be88b6d8cb4495e860ab943d48a822d"
+    "version": "1.0.130",
+    "versionCode": 130,
+    "url": "https://github.com/KVANT01/openmesh-app/releases/download/android-latest/OpenMesh-1.0.130.apk",
+    "sha256": "7843c4d7aa8a121b50ac0d0e7607bd302845e2d404388f083c647826b47d8e29"
   },
   "windows": {
-    "version": "1.0.109",
-    "url": "https://github.com/KVANT01/openmesh-app/releases/download/windows-latest/OpenMesh-Setup-1.0.109.exe",
-    "sha256": "de0ed572af9219e1641b33a868d65831c215cf43832a8195fe3406a97357d70e"
+    "version": "1.0.110",
+    "url": "https://github.com/KVANT01/openmesh-app/releases/download/windows-latest/OpenMesh-Setup-1.0.110.exe",
+    "sha256": "0deb88ec1da256b439f3beefa7653572e9338032eed89699b9d2f2e9b40119b0"
   }
 }
