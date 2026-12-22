@@ -1,11 +1,11 @@
 {
- "version": "fff358f57e2dc248",
+ "version": "2e343ca61d6abf56",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-Cv4vsqUb.js",
+   "path": "assets/browser-CHv9WxQa.js",
    "size": 25776,
-   "sha256": "4db72db5f1d96c4978195cddeecddb651b0ea23eb6b00b0362a90e0ef8f82e50"
+   "sha256": "cf13e65ae25e548c57185a9c1ede5c48e262ec2f507187e0240c5e1a3e5d6ce3"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-D38uYW97.js",
+   "path": "assets/esm-D4V7mCUb.js",
    "size": 328,
-   "sha256": "3df244579d2a951680ce05d862d8d9ed33d5e716620dadc69254152fc27d8002"
+   "sha256": "2fe9d44859628ed33e5809fc2f93894b6b0de9a74e523765c6df66651bdf1b47"
   },
   {
    "path": "assets/index-BEDDmJ_E.css",
@@ -28,14 +28,14 @@
    "sha256": "4ec62cf5e82455d8ef53ad341b3bbfe4312c8b44f22b6f922aeb37293c5aaea3"
   },
   {
-   "path": "assets/index-C-nhkNI_.js",
-   "size": 1740807,
-   "sha256": "3129bb025f3c58dc331f9bb311ff08285e113ae5b733b8682ed6aff907d749b1"
+   "path": "assets/index-De3ZhcMy.js",
+   "size": 1740889,
+   "sha256": "c7671e2a579e38c49fd40b7d13483239e91eaacdf4dbea65a055067496f058cf"
   },
   {
-   "path": "assets/web-Dz5YkVuh.js",
+   "path": "assets/web-CuAGPQ69.js",
    "size": 842,
-   "sha256": "f3f6403c662c106933b36d183e79a901c514238f7259ebdc5dac5d97170af5b4"
+   "sha256": "2a7bd3bcb87cb0eb984a7d3e3ba6945fdae9cf92e08d15c951607702095151ac"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "96526c173c2ff4bebeb629f059f5bb3115fa3321596a89595fc874c9f7fb30f6"
+   "sha256": "11d8dfa78917f304e026c19b5ef4660623e8a7848a794775813fefcfba2a6036"
   },
   {
    "path": "manifest.webmanifest",
@@ -69,8 +69,8 @@
   },
   {
    "path": "sw.js",
-   "size": 30392,
-   "sha256": "5c77aba6501e640c6e31b1c04349c528068fdf639323806dfc58ba32a11e3ab2"
+   "size": 30396,
+   "sha256": "df052c2b80c34948f487b406737395a88832cf96e486baa52557ebac4297bedd"
   }
  ]
 }
