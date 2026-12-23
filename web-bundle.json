@@ -1,11 +1,11 @@
 {
- "version": "df0ce14305ebef59",
+ "version": "5cf689a397dab40f",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-D4J2sOHO.js",
+   "path": "assets/browser-2xp_1eIY.js",
    "size": 25776,
-   "sha256": "5b537dc9994164ae44a0eddf8b1c0743cc62665d016b6a085fdd9baca15b86a1"
+   "sha256": "c11429fb1bff925c3ca6ff39b4b6c40a07656572c88030a30ca5b11ba2e72997"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,24 +18,24 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-DvbwezUg.js",
-   "size": 332,
-   "sha256": "e383868548ac118650c8a6a23b79ce657dd68d46a27ecc689467a85124742fe0"
+   "path": "assets/esm-DwJGnOh7.js",
+   "size": 328,
+   "sha256": "dc87d5f684baf38af698ef533a574e59eef33d97aab5fa97f9a750226440b671"
   },
   {
-   "path": "assets/index-DaVCqNeC.css",
-   "size": 155783,
-   "sha256": "50fc9822f614c9b882a50dfc7c29d8e97595faf4c462184e6b4356a2694ca845"
+   "path": "assets/index-Dv4suKdB.js",
+   "size": 1686005,
+   "sha256": "3e4f8e0f7117997b7ec1e7fb5724d51009f874dc5d75331aeb09b6d678685db8"
   },
   {
-   "path": "assets/index-X9CpmrNP.js",
-   "size": 1685681,
-   "sha256": "4d994217e702351cd9d3dc1d02295f5187e2db183aa50e4e2149563c209aa7e5"
+   "path": "assets/index-e0R5OWJ0.css",
+   "size": 155822,
+   "sha256": "edf962e71e36286b1707924e928efb435d85514b4da3ee335c1aa6395846be3a"
   },
   {
-   "path": "assets/web-CMhI1hEw.js",
+   "path": "assets/web-7Ds0WIVk.js",
    "size": 842,
-   "sha256": "483ad618829c4f91f79a0e54cf4cba924d12e54b67a02eb316b1c91deed56efa"
+   "sha256": "91099281907f4f28d1af54271362df1c9e06aa83a080de6e2592ca6e8b1f0223"
   },
   {
    "path": "icon-180.png",
@@ -54,8 +54,8 @@
   },
   {
    "path": "index.html",
-   "size": 1189,
-   "sha256": "3954aa8c6f236b094cf13ce5c81d801e3024f42230748cdbc774f65160548b95"
+   "size": 1153,
+   "sha256": "5ebbfeeff1916731935b471dc5118e4b757d23f695784f82d61a198c868d3f1f"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30197,
-   "sha256": "4e586f52cbeadfb5db6677ea945c77f8a971004c6be507d751e362a3b69a3a63"
+   "sha256": "5af3be27c7ca26a90b3d85f3a9374270f8c0b0d3a43660473e8fc046036bb24b"
   }
  ]
 }
