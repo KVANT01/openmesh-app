@@ -1,11 +1,11 @@
 {
- "version": "69fcbad22625a100",
+ "version": "df0ce14305ebef59",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-DLWcX7SD.js",
+   "path": "assets/browser-D4J2sOHO.js",
    "size": 25776,
-   "sha256": "cffe54b68f9cd4c9a3c67d61754bd879ee751005e6c54b37b9ed6157b7e90fe5"
+   "sha256": "5b537dc9994164ae44a0eddf8b1c0743cc62665d016b6a085fdd9baca15b86a1"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,24 +18,24 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-CiqROo1-.js",
+   "path": "assets/esm-DvbwezUg.js",
    "size": 332,
-   "sha256": "16592ba650bdb78fa9f584717d8b9c689f105241f49dbfacce92c04624928328"
+   "sha256": "e383868548ac118650c8a6a23b79ce657dd68d46a27ecc689467a85124742fe0"
   },
   {
-   "path": "assets/index-CXTyMZZp.css",
-   "size": 155648,
-   "sha256": "51a880cd39e6540cf0a997fac946948de8fb99b54cab0f52fb1724fb6a193029"
+   "path": "assets/index-DaVCqNeC.css",
+   "size": 155783,
+   "sha256": "50fc9822f614c9b882a50dfc7c29d8e97595faf4c462184e6b4356a2694ca845"
   },
   {
-   "path": "assets/index-DGnI8vhp.js",
-   "size": 1685157,
-   "sha256": "225cc805665b00e02133cbe27b59bae64d43c043464aeda2a0ff66db27e126d5"
+   "path": "assets/index-X9CpmrNP.js",
+   "size": 1685681,
+   "sha256": "4d994217e702351cd9d3dc1d02295f5187e2db183aa50e4e2149563c209aa7e5"
   },
   {
-   "path": "assets/web-D4khC3kn.js",
+   "path": "assets/web-CMhI1hEw.js",
    "size": 842,
-   "sha256": "2f18c5db058de1b5d2b845d7eebb779530b3e453213d442d894dc6a2d9364aba"
+   "sha256": "483ad618829c4f91f79a0e54cf4cba924d12e54b67a02eb316b1c91deed56efa"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1189,
-   "sha256": "976ec0bdae240a1800b0ed4d262ae0095a33b1ff08449e93d929e1b16f58c919"
+   "sha256": "3954aa8c6f236b094cf13ce5c81d801e3024f42230748cdbc774f65160548b95"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30197,
-   "sha256": "372a32a7f2d511cfde31848a2db5d5a0f541416b8c415fafa12b7c473e3a6178"
+   "sha256": "4e586f52cbeadfb5db6677ea945c77f8a971004c6be507d751e362a3b69a3a63"
   }
  ]
 }
