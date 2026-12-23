@@ -1,11 +1,11 @@
 {
- "version": "013794921c5fefbd",
+ "version": "cee4d4f375b629fa",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-CnAPwUDD.js",
+   "path": "assets/browser-D-hpynuv.js",
    "size": 25776,
-   "sha256": "1c41ec940f2d64a9109abdcc64d429cf98e1be5a96f5e5414912f47c5994bb67"
+   "sha256": "6602746a950146ee7529ca8ddab25a20fd57effd8dfbd056bdb77a70902f4b1c"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -13,29 +13,29 @@
    "sha256": "082b52910950a2729b24a723a5688fb9a6d461482d7076becf932b308244bfbe"
   },
   {
+   "path": "assets/esm-BXgsn7UX.js",
+   "size": 332,
+   "sha256": "d6a642920d38b4c543cfc267947d8bb5796399556d287f4d5f8a0ef88f5b00f9"
+  },
+  {
    "path": "assets/esm-CfVhJv_b.js",
    "size": 416560,
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-CzRZRQpa.js",
-   "size": 332,
-   "sha256": "2c1cadbb0b1f1f5f81ad046754b7de9e71eb5c9f76f009b9c0ff6e99054ad895"
+   "path": "assets/index-Dvr8D4Bx.css",
+   "size": 153785,
+   "sha256": "ea522d474e6bd873a471b4399cbc473803099d1e05b3ddfba98cd9763a67901c"
   },
   {
-   "path": "assets/index-BrFrz2Qh.js",
+   "path": "assets/index-h7NX9GBM.js",
    "size": 1682199,
-   "sha256": "b7f11adcaa02fb0617af1d45196552c6a8230babb8f9a2d6c3c7985d560b1150"
+   "sha256": "f1004f22654534d633343d093f4bdb0707eb6d133b09cb1665a046fcd3df62be"
   },
   {
-   "path": "assets/index-CvhFwIsF.css",
-   "size": 153615,
-   "sha256": "1f171ddb0c40ddebbdc9d99f1a47cf427ebff18720347525b69fcfaffe2c7815"
-  },
-  {
-   "path": "assets/web-DgBDi6ed.js",
+   "path": "assets/web-B1sSUS1J.js",
    "size": 842,
-   "sha256": "d4bd9b00bc5056d89ad9ff51c44688a01d0731fd7e3f2691fcc3f5668c82aa09"
+   "sha256": "342c17d247703ab6590c700d1a94a1d877d4e1454f4ea557719e1620c446e7c7"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1189,
-   "sha256": "377479a84b1dd480f78c46c0dd27fef75fe41f2cb1589e8bc9176df9c4ed95f3"
+   "sha256": "6db164febe5a29e6f1e8cf4f394edba81da7f40fdb489892dd06f16a853317a2"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30197,
-   "sha256": "06861250de79935de394d3ce49ece9cd5b033d92d9413f700f6d09c56500b5bd"
+   "sha256": "08ca93e25e7e72cf1c3ec9d3317c667b1f2a21021c81473522a6d041d14b3c4b"
   }
  ]
 }
