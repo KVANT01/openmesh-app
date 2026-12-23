@@ -1,11 +1,11 @@
 {
- "version": "5cf689a397dab40f",
+ "version": "8c21627af50ebab6",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-2xp_1eIY.js",
+   "path": "assets/browser-CTOZNvaZ.js",
    "size": 25776,
-   "sha256": "c11429fb1bff925c3ca6ff39b4b6c40a07656572c88030a30ca5b11ba2e72997"
+   "sha256": "93b0a62b3cb870d2c032ec2ceb0d34b0582af03b303538408244053739f4a482"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,14 +18,14 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-DwJGnOh7.js",
+   "path": "assets/esm-DtJqQeKN.js",
    "size": 328,
-   "sha256": "dc87d5f684baf38af698ef533a574e59eef33d97aab5fa97f9a750226440b671"
+   "sha256": "bf891ce1a938b63800c5591de088bcf7148f9c1d64b7906de3b6cad95c132ae1"
   },
   {
-   "path": "assets/index-Dv4suKdB.js",
-   "size": 1686005,
-   "sha256": "3e4f8e0f7117997b7ec1e7fb5724d51009f874dc5d75331aeb09b6d678685db8"
+   "path": "assets/index-DaIC-bKB.js",
+   "size": 1686356,
+   "sha256": "0c7a640b32355aa76fa31a98f0f268baa469e60e389fa440e7b103aabafbd449"
   },
   {
    "path": "assets/index-e0R5OWJ0.css",
@@ -33,9 +33,9 @@
    "sha256": "edf962e71e36286b1707924e928efb435d85514b4da3ee335c1aa6395846be3a"
   },
   {
-   "path": "assets/web-7Ds0WIVk.js",
+   "path": "assets/web-xR-s_wU3.js",
    "size": 842,
-   "sha256": "91099281907f4f28d1af54271362df1c9e06aa83a080de6e2592ca6e8b1f0223"
+   "sha256": "2d478456ce74276a529c652af7c44c22b5c530e1ab752c03b64113fda06ba43d"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "5ebbfeeff1916731935b471dc5118e4b757d23f695784f82d61a198c868d3f1f"
+   "sha256": "e49021339a6e895bb0a4933beac8ece5e1bd09e0bd467312391afc9139420b89"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30197,
-   "sha256": "5af3be27c7ca26a90b3d85f3a9374270f8c0b0d3a43660473e8fc046036bb24b"
+   "sha256": "aabcfce243367f7c046a4018b73fefc9ad5c30bab0ec47ae715117512e31ecfb"
   }
  ]
 }
