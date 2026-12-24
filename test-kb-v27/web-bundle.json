@@ -1,16 +1,11 @@
 {
- "version": "e9088e3a43f08f15",
+ "version": "f80daf468d829e2e",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-zN6nwWjn.js",
+   "path": "assets/browser-BFp4ZtZW.js",
    "size": 25776,
-   "sha256": "33c2b467191e67c45320c87a60d0a361c19db241aefc768b87ab83a3b7dd046b"
-  },
-  {
-   "path": "assets/esm-BEj1d1zh.js",
-   "size": 328,
-   "sha256": "423bb25382d8de95ab6ed16407dda3ebd7586111540ed1a8ce0ccfd2819dc420"
+   "sha256": "23a249fc9d545ba6d16664672087709ea26c5ba3d340da5e96eddb5c7a715970"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -23,19 +18,24 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
+   "path": "assets/esm-MM-vAr7P.js",
+   "size": 328,
+   "sha256": "d83bade03dc4d1873e398e598da194325b7e5ac0bcb2427e4d460d072df87aeb"
+  },
+  {
    "path": "assets/index-BSk0RCje.css",
    "size": 156701,
    "sha256": "f3ddcc0b6ac590a349ad74d5652de1467da0a6b9199432f15f8d64795b18cd99"
   },
   {
-   "path": "assets/index-C0musFy2.js",
-   "size": 1687919,
-   "sha256": "2a5b8e51adaf36b950f97d85f43069a5017932488445516f4f93453ba4f83761"
+   "path": "assets/index-CHYr8byl.js",
+   "size": 1687918,
+   "sha256": "3c67826123dc6a9c1bb94f7595c3afbeff3712fa14071a4d7e52f369491d74e5"
   },
   {
-   "path": "assets/web-38xsfSDm.js",
+   "path": "assets/web-dd4Or6m5.js",
    "size": 842,
-   "sha256": "c53a4b3fb34546de54cdd740e6c66e539d19b59983b0fd885a70e2363de71b57"
+   "sha256": "d8d0dcff3e6e00a0f1448f4c051aad66f80b2552c80ac905d724e854aaad1bcf"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "e49683fbb9626b573ddf07e097f1fd69733fc421695adc69e30467a92c7e89e4"
+   "sha256": "e0318b90faaf4389555e222be4839bf064283933f707f8527c9b9498657ffd40"
   },
   {
    "path": "manifest.webmanifest",
@@ -69,8 +69,8 @@
   },
   {
    "path": "sw.js",
-   "size": 30190,
-   "sha256": "d53861a2460f012b862bc58fca227af9357d9b37fc288ee221c0bc77b38c4613"
+   "size": 30189,
+   "sha256": "82757d8f7c45325f7ac7ff54db2b823588516975cd9bba5794820febca03caae"
   }
  ]
 }
