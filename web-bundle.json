@@ -1,11 +1,11 @@
 {
- "version": "50a9c8ef6b514c72",
+ "version": "c42da61a0da0964f",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-DkJz0l38.js",
+   "path": "assets/browser-DXp89JRc.js",
    "size": 25776,
-   "sha256": "47a6a163e4baf8e72df24171789d60f6f83e415693814cca4d50120d5ffba4b5"
+   "sha256": "d5bcc701ac1cbfc48a10361c2e5f118d1755b2b54d1a5958eb0eaf8e27832a25"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,14 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-uYQxxSwd.js",
+   "path": "assets/esm-PEzg0_Vt.js",
    "size": 328,
-   "sha256": "b71fa636d4c609dcfc96355ef34c5a2562310dd19145ea206db09307b600fa51"
-  },
-  {
-   "path": "assets/index-BUEAvpb3.js",
-   "size": 1758494,
-   "sha256": "606bccb49b34c5866faf9fba3660282eb070375482a5e225384685ea6b20910a"
+   "sha256": "3d0da25622695e5124a9148c46ec499657fba83aa101037ccd40c19258cc31f7"
   },
   {
    "path": "assets/index-CBcBRy_Y.css",
@@ -33,9 +28,14 @@
    "sha256": "eaaa5dc6615aeedac42ac9e5bd3355a1ce4beb2f9efdb6edb759c74fc10702e3"
   },
   {
-   "path": "assets/web-D2SJG0um.js",
+   "path": "assets/index-fv_pfJYA.js",
+   "size": 1758517,
+   "sha256": "31fbfc4554a3f7cc8bb74a6708163ddfa0cafaa7abe7e0caa53ca4ed69645a28"
+  },
+  {
+   "path": "assets/web-B4B7bMaH.js",
    "size": 842,
-   "sha256": "4969f0a73c2015a85d93d8e3c4af4aef929e772fd587d6702c7d50b92882c6e1"
+   "sha256": "c4c2e3fb0c1c1c2252cc4c66259667f784388eb15bd5a47e005bd2859d01a601"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "68e450430ae827209682ac9e14bd02c7a6cf3ffaad953f741b76e29ddec50629"
+   "sha256": "4dd03b31e69b368a40c7c260b01d5147f8467b74cde91631d5267a7ec8b39e44"
   },
   {
    "path": "manifest.webmanifest",
@@ -69,8 +69,8 @@
   },
   {
    "path": "sw.js",
-   "size": 30590,
-   "sha256": "4f5a08b09b4d941dbc70352166100b4a498410d85501f61d6fe0559e2bf69dcf"
+   "size": 30592,
+   "sha256": "afda1ef5ba1581042e215c397c91a259d9a2bd39a7fc6bbdc542967a3f0cf3f6"
   }
  ]
 }
