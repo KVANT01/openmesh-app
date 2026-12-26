@@ -1,11 +1,11 @@
 {
- "version": "84f4ac32c8beab37",
+ "version": "45879aef4b823fae",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-CjdJ87wk.js",
+   "path": "assets/browser-CoTxhGni.js",
    "size": 25776,
-   "sha256": "9671e58fbe02836254aa65eaf54114d4c78bf2b583b2ca64bb4bd31842d43b51"
+   "sha256": "03c80c5bbbcc1772f2e95cdb58ba9a56c2cf91b2e4295040687582de6834867b"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,14 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-DlUcV-3X.js",
+   "path": "assets/esm-VWGaJIUL.js",
    "size": 328,
-   "sha256": "213e3e8c4b743d1edc18895dfa0ea30681d80da1b5e567ff023141e49cab8d0e"
+   "sha256": "43d2c72c62dea40221723afa9556953d4fc0d3e0f95bf28795364fdbeb9d6b26"
+  },
+  {
+   "path": "assets/index-Bh-zCCAD.js",
+   "size": 1758853,
+   "sha256": "d561ef9ef390c0d9d3c70e19da87d5761c1558a5f5dccdbc87535aa61df4d77d"
   },
   {
    "path": "assets/index-CBcBRy_Y.css",
@@ -28,14 +33,9 @@
    "sha256": "eaaa5dc6615aeedac42ac9e5bd3355a1ce4beb2f9efdb6edb759c74fc10702e3"
   },
   {
-   "path": "assets/index-dOz41QgF.js",
-   "size": 1758837,
-   "sha256": "9f80be67cffb12949e72c3aa62e5ebb331003c6ded32c36a5d5743312cdc43ae"
-  },
-  {
-   "path": "assets/web-Cq5fnwHw.js",
+   "path": "assets/web-BT49lz0H.js",
    "size": 842,
-   "sha256": "bf6c91f07910572dc7b5d9955cb57c958f5a4cce9649688f9a548492a6f342b7"
+   "sha256": "0999672dbae846e0803197381c60113ce9bba70e4cf999d510cd544e6e904d9c"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "29bd291087f7c1352249190d546ab0e4c79243acbf437adb3cd635303a076ba4"
+   "sha256": "f9688d237d43375332227636d508ebcedc43c699da76eafb170e6923eb219215"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30594,
-   "sha256": "f4877e36be74025ed658ff92ee192d3756d66eab02b599df29d1e7ea3d5023ce"
+   "sha256": "69544900fc4ff847590a3e25a9c7034ff777506d10463e33ebde044d3b01c62c"
   }
  ]
 }
