@@ -5,7 +5,7 @@
         "sha256": "c5bc6e7ae07ec1728664d27d8b2921dc137f45b28aa7e0aeca6ec1b0f4918757"
     },
     "android": {
-        "url": "https://github.com/KVANT01/openmesh-app/releases/download/android-latest/OpenMesh-1.0.136.apk",
+        "url": "https://kvant01.github.io/openmesh-app/OpenMesh-1.0.136.apk",
         "versionCode": 136,
         "version": "1.0.136",
         "sha256": "a0ed5826a13898452d54cfe734fd78e606a49ddce0fdb4edbea7e9bb8298686d",
