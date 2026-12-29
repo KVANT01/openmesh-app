@@ -1,11 +1,11 @@
 {
- "version": "69fad49049f7fb06",
+ "version": "02e9ab6bad88edf9",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-BV4TCrFg.js",
+   "path": "assets/browser-CWZ0axGB.js",
    "size": 25776,
-   "sha256": "2d028f83e6f31a75d10416d7f2a47aba27f9263d17d49bcf5fe8b819b96d0d51"
+   "sha256": "5e5fc284e36797f1eb0a34a509da87611620d7b5966d6ab1c4cdb90e3f35416b"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-ouModbzH.js",
+   "path": "assets/esm-ClljDeFd.js",
    "size": 328,
-   "sha256": "cd7f6a952a7dd1f0a68b69300f3708639cd4df6bfbbc309b9899bcbd93cfdbdf"
+   "sha256": "dccd58a982035db01ea0a92e406727037d528b3ccae088a0939b86f9646d72f0"
   },
   {
    "path": "assets/index-C8G1elRf.css",
@@ -28,14 +28,14 @@
    "sha256": "bed7d7fd80315e4419795f291e7d7ebd74a6068f67752707e8f9d19080d00168"
   },
   {
-   "path": "assets/index-CBPqXbxh.js",
-   "size": 1789177,
-   "sha256": "b943a4c91886fab0889c6315812e4ab258273b7fb276d8648bba296512ee9fc1"
+   "path": "assets/index-FieGQc7j.js",
+   "size": 1789487,
+   "sha256": "3a341257598be098608614b4d1b0330cf685b746ff172e92abe542b4463a2094"
   },
   {
-   "path": "assets/web-BQjDQNYq.js",
+   "path": "assets/web-0paK0Lck.js",
    "size": 842,
-   "sha256": "767599d1a34e0f955b5800e5eeaae62358b902b3e4ab8759954f98eb4950345e"
+   "sha256": "cca5b11eed9b866bc94198a2ece419a0d7b0fca66137616c27b76d952a397ef4"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "2cad41ab2abf467534f6bbf0b110be16d1754d07b69f458505d82488e10d936c"
+   "sha256": "4ba57c8133d570ce92cf693bde38e2ce0cab0a2dc125ae8bc38c39f87de091cf"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30598,
-   "sha256": "f8c2bff089bcca9330eca08ea4cb22ec95cf1d96a637606d6a6673f719303527"
+   "sha256": "02c7ef69e14d9e4dcb484c40a36123b1c84594a66d0b9672338c44cc67b59a10"
   }
  ]
 }
