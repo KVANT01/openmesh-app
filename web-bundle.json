@@ -1,11 +1,11 @@
 {
- "version": "f965bbe2bc0d95c8",
+ "version": "5c09b3d94e7dd1b4",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-BJpan_vv.js",
+   "path": "assets/browser-Cm_we9t0.js",
    "size": 25776,
-   "sha256": "35079942a49e6b14722f86eb56ccff06715042de450a72df045cad6ac4fb1a80"
+   "sha256": "67b88a3496d24ab3b525643d536cdff9ae2a28e99f59875f8e4bdda823c37f6c"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,14 +18,14 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-DpMMdSCW.js",
+   "path": "assets/esm-DP9qTurE.js",
    "size": 328,
-   "sha256": "0e277e12d1cb3f42b0d86cadc1171f125f0124531fef32af782cb566a74b8c1e"
+   "sha256": "990f5926a51a6f85f5eafdda108a82d13dc4cbd554a112ec8926c84dbfdeff56"
   },
   {
-   "path": "assets/index-BWPVNAj0.js",
-   "size": 1788463,
-   "sha256": "12e2d4ca38be6d66a8190927c15f1adb6d6e56bb88ac2d5b986f218941dd96ee"
+   "path": "assets/index-BWvddSdS.js",
+   "size": 1788670,
+   "sha256": "3287061528eb9c231b903b0d7ffc13106c58ae37bfc12dce2b6036730ef4d52e"
   },
   {
    "path": "assets/index-C8G1elRf.css",
@@ -33,9 +33,9 @@
    "sha256": "bed7d7fd80315e4419795f291e7d7ebd74a6068f67752707e8f9d19080d00168"
   },
   {
-   "path": "assets/web-OFe-XOIt.js",
+   "path": "assets/web-CYecQwhm.js",
    "size": 842,
-   "sha256": "3a569076aba17f04b27450f643aee7d4f2a8014cf66a5a6cc5f933f3e27aa468"
+   "sha256": "71e7a52da8b5e2877ff166bae436a18d3b5fe57bc6a2a6666c46c6e03bce4260"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "7ffe2cc41e471acec74b5a545f98a5de520a6759fcfbd4b144d51bdd90fcc764"
+   "sha256": "ff083f7b00d83c2cd04f232dbe883c458595382edf3a46884897bf63a88f41c9"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30598,
-   "sha256": "2a7e5896b4bfca14f0183985b324f567663066afa29d6fd1990451c161c84427"
+   "sha256": "78a246cacb689f64c86c09aa7b67e618285c2dff11b2a02ebed0fb75129286ee"
   }
  ]
 }
