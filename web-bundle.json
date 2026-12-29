@@ -1,11 +1,11 @@
 {
- "version": "52bcc1230c4e905c",
+ "version": "d1e7637b1e0cb037",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-JUUYX_Np.js",
+   "path": "assets/browser-Dm7x5Rec.js",
    "size": 25776,
-   "sha256": "2e1ae6932ffcc0aa089b84fb0a01623ea442ff77d9ec234cf81529bb3ab1f693"
+   "sha256": "c9316a0d85c50c1a004695172c38a003f5d433f78c469bc612cce6f09dd9933a"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,14 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-DuKifYY_.js",
+   "path": "assets/esm-yjyPRpHX.js",
    "size": 328,
-   "sha256": "2478c540c8d26b0dc2c6b17595f9b08f2abe1522de6ed4822b89ffe2c3fa1f41"
-  },
-  {
-   "path": "assets/index-BfPVXdTY.js",
-   "size": 1790346,
-   "sha256": "da9cf9b838d6375a67eae30ed717fe7e79ed8eb60465bd0f00caefef69ca05c1"
+   "sha256": "53ee84fa3a3704f1ee1d6ee3459c1f27318a2f773f6818671a8a6de907967a85"
   },
   {
    "path": "assets/index-C8G1elRf.css",
@@ -33,9 +28,14 @@
    "sha256": "bed7d7fd80315e4419795f291e7d7ebd74a6068f67752707e8f9d19080d00168"
   },
   {
-   "path": "assets/web-DiLECzTb.js",
+   "path": "assets/index-CO1EXSkK.js",
+   "size": 1790446,
+   "sha256": "b2c0125cbaeb6c66d566bf60bb9d50ec02eeef3bc4131d8a2b0cc98e77d582fc"
+  },
+  {
+   "path": "assets/web-D_Ytyb5L.js",
    "size": 842,
-   "sha256": "51d822e37a9bd9ee5b36d9ca175ad4a7d10aa5e3139940bad9ae02158d6a10bd"
+   "sha256": "fdb8917383adbf9a995fb44cad33c9d626ac0f65850a10b6089733d7cbd20747"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "4ae95813719fba4ecabf2f71e8369998073c68fed3ca8c9c396bca909cbdac68"
+   "sha256": "32d91358adb5a7e8d2cba7beca7a733b5d5736f3da4ec7ce9add613bfc72f14b"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30598,
-   "sha256": "6fb32d97f5a1cfdd7c77222b9a5dfa401378cd8419084924ffdbc68aceac4b9c"
+   "sha256": "c2dfd986204f0a6e60cf15ce229e154480e65c348e6a80f8851b8a0fa0772a1f"
   }
  ]
 }
