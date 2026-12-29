@@ -1,16 +1,11 @@
 {
- "version": "751558b9624638b1",
+ "version": "6e176398bbad4fe9",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-Bad_rP2Y.js",
+   "path": "assets/browser-CicjtDLF.js",
    "size": 25776,
-   "sha256": "fe1ae41056c00983880c5e4d926a88b2056d6678d7f7ed11f048dcf7138eacff"
-  },
-  {
-   "path": "assets/esm-BhktJ9WH.js",
-   "size": 328,
-   "sha256": "eb77d5dd06b7fa0e71e1021511d65bb86a29d771cfeabc29a26597f23bb11cd3"
+   "sha256": "2e52a26e0e1c0e9cf656e6cbde26ae4081dc41ddadf90035326aa9a761bf60f0"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -23,19 +18,24 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
+   "path": "assets/esm-DiYZYjUh.js",
+   "size": 328,
+   "sha256": "983913f245871bc0b45b9eb8bb2f92fad4661fc10bd659e69c2b8b61f9be7a3d"
+  },
+  {
    "path": "assets/index-C8G1elRf.css",
    "size": 173099,
    "sha256": "bed7d7fd80315e4419795f291e7d7ebd74a6068f67752707e8f9d19080d00168"
   },
   {
-   "path": "assets/index-CLQS76U_.js",
-   "size": 1789777,
-   "sha256": "81005dd9da0b379070bb06f0eb25810af71425015cbb50a581b2a3edc30ad742"
+   "path": "assets/index-DvFqJZuJ.js",
+   "size": 1789996,
+   "sha256": "a7a8029c5e7a7acd226f92f41a3fd4cf906ec865041731ce9b5dae57e50ae623"
   },
   {
-   "path": "assets/web-CdWD3XXB.js",
+   "path": "assets/web-DnBqObX4.js",
    "size": 842,
-   "sha256": "c76aa7bc72f40e5ca62419bdb8ef15345c1c34f4c6c33c927c9b4f3ab2bac603"
+   "sha256": "5ff71802b9edac433ca50d7e16023efdfb8818663abf8e55699df70275036350"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "667797ae5b03bcf9ca98a702b77120c7906f65496bb4639f27d02f8e550ba942"
+   "sha256": "d3279476b5221c26667fc015027558177a8cd2788e00ecbf666132400055847c"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30598,
-   "sha256": "f7b03825249f3be8f4bc44d5d3b2ab763279384d2e837bc12137f9297391133c"
+   "sha256": "7a159351b9f509f7d527a837b9bc380df0b6cea132a0377f7059e15f08ab115a"
   }
  ]
 }
