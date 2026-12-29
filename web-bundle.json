@@ -1,11 +1,11 @@
 {
- "version": "47820c6d65de34e1",
+ "version": "724aa12303aa3a93",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-a8JOcd3q.js",
+   "path": "assets/browser-BnaiQfvZ.js",
    "size": 25776,
-   "sha256": "dd7db01f001225219a575bddc5205a52912b518e6bb23bb2945eabd98e125ad8"
+   "sha256": "d8a17f8a16bd2223d9fc579cec08c952224d110b2d671342e2796f683ca6b946"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -13,9 +13,9 @@
    "sha256": "082b52910950a2729b24a723a5688fb9a6d461482d7076becf932b308244bfbe"
   },
   {
-   "path": "assets/esm-By1-8VQZ.js",
+   "path": "assets/esm-BvD6IxJW.js",
    "size": 328,
-   "sha256": "f861878c8549c88012ba8ab5e2602c63b8d5c6c34295224bdb023ed5199fb12c"
+   "sha256": "0693ac89dcca12c2d96dce8222280c8aaabd06637c82d6b38e12578f1489f9be"
   },
   {
    "path": "assets/esm-CfVhJv_b.js",
@@ -28,14 +28,14 @@
    "sha256": "bed7d7fd80315e4419795f291e7d7ebd74a6068f67752707e8f9d19080d00168"
   },
   {
-   "path": "assets/index-D-2fIMFF.js",
-   "size": 1792950,
-   "sha256": "2a013813a5a16ea077b5fc9871c524bc53ee09a22a273902f50475ce244e5eab"
+   "path": "assets/index-D5qj9P2y.js",
+   "size": 1793886,
+   "sha256": "449b0714d660f64d821fe9e42b78542869f422d4f10c2bb8695490ef39dde96e"
   },
   {
-   "path": "assets/web-Ct_6Deoe.js",
+   "path": "assets/web-CR1eBbh_.js",
    "size": 842,
-   "sha256": "d7bb3dc3bddcb9b73b6ff2cafd97af6b886c170938e1f4301da8e012fff1bf61"
+   "sha256": "aa278546b75e02b82bf4fe9daa375cb406b6e31bcc908240734486c9f7557a7f"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "f0666b08e6d305953899ccccda0215d38109a485f6d01052ac25850cda641e68"
+   "sha256": "5eebd60501010990d0ce7a1a20e4b9bc299078770f32eba0f87b697b6ca6f0af"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30592,
-   "sha256": "613c8324401e48507a0097abc59ef3adfb6c4369f816a56bcbb83e2eb428786e"
+   "sha256": "b9d0f9673f3d1ed31cafa2fb83176ca69931983000fc60b7f1df0ea715955d47"
   }
  ]
 }
