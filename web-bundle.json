@@ -1,11 +1,11 @@
 {
- "version": "02e9ab6bad88edf9",
+ "version": "561fa1599ed31219",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-CWZ0axGB.js",
+   "path": "assets/browser-g-ejDSAC.js",
    "size": 25776,
-   "sha256": "5e5fc284e36797f1eb0a34a509da87611620d7b5966d6ab1c4cdb90e3f35416b"
+   "sha256": "511edf0f6ca6423bdc9300bdcbe222293550393f0381771110be17f15d7294cb"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,14 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-ClljDeFd.js",
+   "path": "assets/esm-DZso3CIg.js",
    "size": 328,
-   "sha256": "dccd58a982035db01ea0a92e406727037d528b3ccae088a0939b86f9646d72f0"
+   "sha256": "363701395712d2f5fc4d7b5dd3dca2ea02f22af6ec145a538dc0c8d91f658f5a"
+  },
+  {
+   "path": "assets/index-BkNFHoQe.js",
+   "size": 1789528,
+   "sha256": "194263479574b137fe8f12f3cadb5011b03b8bd03c27c68f85639062d7c3aa8b"
   },
   {
    "path": "assets/index-C8G1elRf.css",
@@ -28,14 +33,9 @@
    "sha256": "bed7d7fd80315e4419795f291e7d7ebd74a6068f67752707e8f9d19080d00168"
   },
   {
-   "path": "assets/index-FieGQc7j.js",
-   "size": 1789487,
-   "sha256": "3a341257598be098608614b4d1b0330cf685b746ff172e92abe542b4463a2094"
-  },
-  {
-   "path": "assets/web-0paK0Lck.js",
+   "path": "assets/web-BimDf-R0.js",
    "size": 842,
-   "sha256": "cca5b11eed9b866bc94198a2ece419a0d7b0fca66137616c27b76d952a397ef4"
+   "sha256": "d80dbfff39ad0c26ca88db0ba9ab7bbf23d03bc19f32f20055cc76e51bc86987"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "4ba57c8133d570ce92cf693bde38e2ce0cab0a2dc125ae8bc38c39f87de091cf"
+   "sha256": "2681b941b639de8af327f0d601b27c2d56a4507de6f43876fa1395440cac408e"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30598,
-   "sha256": "02c7ef69e14d9e4dcb484c40a36123b1c84594a66d0b9672338c44cc67b59a10"
+   "sha256": "ce9b54ed4739d1897ab70762eabdc47dfbc9f391d27192831270dd76291a5ceb"
   }
  ]
 }
