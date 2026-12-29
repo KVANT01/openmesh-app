@@ -1,11 +1,11 @@
 {
- "version": "5c09b3d94e7dd1b4",
+ "version": "69fad49049f7fb06",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-Cm_we9t0.js",
+   "path": "assets/browser-BV4TCrFg.js",
    "size": 25776,
-   "sha256": "67b88a3496d24ab3b525643d536cdff9ae2a28e99f59875f8e4bdda823c37f6c"
+   "sha256": "2d028f83e6f31a75d10416d7f2a47aba27f9263d17d49bcf5fe8b819b96d0d51"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,14 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-DP9qTurE.js",
+   "path": "assets/esm-ouModbzH.js",
    "size": 328,
-   "sha256": "990f5926a51a6f85f5eafdda108a82d13dc4cbd554a112ec8926c84dbfdeff56"
-  },
-  {
-   "path": "assets/index-BWvddSdS.js",
-   "size": 1788670,
-   "sha256": "3287061528eb9c231b903b0d7ffc13106c58ae37bfc12dce2b6036730ef4d52e"
+   "sha256": "cd7f6a952a7dd1f0a68b69300f3708639cd4df6bfbbc309b9899bcbd93cfdbdf"
   },
   {
    "path": "assets/index-C8G1elRf.css",
@@ -33,9 +28,14 @@
    "sha256": "bed7d7fd80315e4419795f291e7d7ebd74a6068f67752707e8f9d19080d00168"
   },
   {
-   "path": "assets/web-CYecQwhm.js",
+   "path": "assets/index-CBPqXbxh.js",
+   "size": 1789177,
+   "sha256": "b943a4c91886fab0889c6315812e4ab258273b7fb276d8648bba296512ee9fc1"
+  },
+  {
+   "path": "assets/web-BQjDQNYq.js",
    "size": 842,
-   "sha256": "71e7a52da8b5e2877ff166bae436a18d3b5fe57bc6a2a6666c46c6e03bce4260"
+   "sha256": "767599d1a34e0f955b5800e5eeaae62358b902b3e4ab8759954f98eb4950345e"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "ff083f7b00d83c2cd04f232dbe883c458595382edf3a46884897bf63a88f41c9"
+   "sha256": "2cad41ab2abf467534f6bbf0b110be16d1754d07b69f458505d82488e10d936c"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30598,
-   "sha256": "78a246cacb689f64c86c09aa7b67e618285c2dff11b2a02ebed0fb75129286ee"
+   "sha256": "f8c2bff089bcca9330eca08ea4cb22ec95cf1d96a637606d6a6673f719303527"
   }
  ]
 }
