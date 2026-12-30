@@ -1,11 +1,11 @@
 {
- "version": "8674d387bdef6b10",
+ "version": "7bd79c90b058572f",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-CAVoLtY1.js",
+   "path": "assets/browser-Bsz1dOUz.js",
    "size": 25776,
-   "sha256": "af2036089aa8d5e79bf3b78feca5ca1a00755225db9e8cc56d1e343860625306"
+   "sha256": "868403d1bb2a4630c0743e0ae31966d136b59523499f2b3e0a30021bf4d77e9c"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -13,14 +13,14 @@
    "sha256": "082b52910950a2729b24a723a5688fb9a6d461482d7076becf932b308244bfbe"
   },
   {
-   "path": "assets/esm-C6zOz4Nk.js",
-   "size": 328,
-   "sha256": "05a5dc9915b36e44b0ce3c3d04139625738135a441e8ffda1913013c1c381740"
-  },
-  {
    "path": "assets/esm-CfVhJv_b.js",
    "size": 416560,
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
+  },
+  {
+   "path": "assets/esm-GSlPzOJF.js",
+   "size": 328,
+   "sha256": "edc053f0453cae8b80865056ae5bda49ecb652c0496006fcdd6f6c7f30858077"
   },
   {
    "path": "assets/index-CYunvYQS.css",
@@ -28,14 +28,14 @@
    "sha256": "a5d0ec65c0dbf2ea3bd42eb575494e559d1640af672329f8e9f4e0dc988bd343"
   },
   {
-   "path": "assets/index-SiGavkPi.js",
-   "size": 1802237,
-   "sha256": "ef509eeb26f79114be2820c2d73b1f4b1333de1159a6bee0c23fd44c0065338b"
+   "path": "assets/index-DHIKtcW6.js",
+   "size": 1807115,
+   "sha256": "68f559b8711fdc8586e87e64a5cdfaa1b02212cb0269e5b2d5f3455c75df8660"
   },
   {
-   "path": "assets/web-BVQHspoE.js",
+   "path": "assets/web-DqHU3m3X.js",
    "size": 842,
-   "sha256": "db91ac9f825842eb52f1ba8f5714c398e70efb71753201c84b76f6225f24415f"
+   "sha256": "657a4b6d3ce270718d395c2795618d90b48cba967fcfb8b3aa45b5cee276a7fc"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "4ea3151d52b68642b90e5d475b6a0148f9d3cc94fdc60d211948ec3858190446"
+   "sha256": "03d68bd1acd0398419957061bb22b50eecf38eeb2ee6f10ef9f4308e9f88f8db"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30592,
-   "sha256": "9453aebf2177ce05070c9684cbdc319a78fc0596001907b989a5b8ea48dd44f9"
+   "sha256": "c6b68a601903fe9f033b9aead7bc96fc6c7603b1f8e523d1daf176b6de221b8e"
   }
  ]
 }
