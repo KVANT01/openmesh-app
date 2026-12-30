@@ -1,11 +1,11 @@
 {
- "version": "724aa12303aa3a93",
+ "version": "a4bce3c357b3a8ff",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-BnaiQfvZ.js",
+   "path": "assets/browser-BipktaJW.js",
    "size": 25776,
-   "sha256": "d8a17f8a16bd2223d9fc579cec08c952224d110b2d671342e2796f683ca6b946"
+   "sha256": "9adcd08938cb5c58bef9b7d91daa30e9a4664870f991305674de7019dedd4579"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -13,9 +13,9 @@
    "sha256": "082b52910950a2729b24a723a5688fb9a6d461482d7076becf932b308244bfbe"
   },
   {
-   "path": "assets/esm-BvD6IxJW.js",
+   "path": "assets/esm-Bnlz0Ddt.js",
    "size": 328,
-   "sha256": "0693ac89dcca12c2d96dce8222280c8aaabd06637c82d6b38e12578f1489f9be"
+   "sha256": "43ddf6d739e220e048c15407bd67f7c18cd729d137f947fdaa2b1fca49265065"
   },
   {
    "path": "assets/esm-CfVhJv_b.js",
@@ -28,14 +28,14 @@
    "sha256": "bed7d7fd80315e4419795f291e7d7ebd74a6068f67752707e8f9d19080d00168"
   },
   {
-   "path": "assets/index-D5qj9P2y.js",
-   "size": 1793886,
-   "sha256": "449b0714d660f64d821fe9e42b78542869f422d4f10c2bb8695490ef39dde96e"
+   "path": "assets/index-dUZd1IXR.js",
+   "size": 1795647,
+   "sha256": "71c288c348fa4679ad8113d5eeeccb788f3cbea8cfdc36ce288c66134a086a5f"
   },
   {
-   "path": "assets/web-CR1eBbh_.js",
+   "path": "assets/web-mrtiGFqI.js",
    "size": 842,
-   "sha256": "aa278546b75e02b82bf4fe9daa375cb406b6e31bcc908240734486c9f7557a7f"
+   "sha256": "ff6d8b68d62d095e7cf077ae31c37e729c5cbe290222337f7932af9622b15e85"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "5eebd60501010990d0ce7a1a20e4b9bc299078770f32eba0f87b697b6ca6f0af"
+   "sha256": "00f1a07507e2a3350ab13f0bb751a5b6bd0dbc730fed35afa55384b084bc4ea5"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30592,
-   "sha256": "b9d0f9673f3d1ed31cafa2fb83176ca69931983000fc60b7f1df0ea715955d47"
+   "sha256": "09d56dc51fc92a759d5f57faa774e870293f190b7952d0618d9e57761504e71d"
   }
  ]
 }
