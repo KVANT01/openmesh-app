@@ -1,11 +1,11 @@
 {
- "version": "a08bd0b9c82c48b2",
+ "version": "6c404cd2ee391aa7",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-BIWkhQJF.js",
+   "path": "assets/browser-CmZc6eEi.js",
    "size": 25776,
-   "sha256": "81f7d965f50d6e83e53b75b40d87ca765767246fc1321b6df30c528a1c052f8e"
+   "sha256": "a1ebbdb13c22f528a415c25a70dd0eafee98b3678c07255c30f5d55b72cf44e5"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,14 +18,14 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-z2JD654c.js",
+   "path": "assets/esm-v3Wl1nNO.js",
    "size": 328,
-   "sha256": "2633d0ebe8d832b8c09c665d360f77d7074d9e59c8247954cf01a17c5cb725dd"
+   "sha256": "7ae16a07c0e10aedd3abb4e410ced01cbdf78f7578037cc6b107920ffa56df06"
   },
   {
-   "path": "assets/index-B3ThSph1.js",
-   "size": 1806117,
-   "sha256": "bfe10c50fb03799316f648ff132f20b1022e00450b16412cf791ef566c58913f"
+   "path": "assets/index-B4U7D0Yg.js",
+   "size": 1806174,
+   "sha256": "1b1748812183c295e5071edeec9d6f00beea9e54e38cc054099a74b823b9bfe9"
   },
   {
    "path": "assets/index-Cb91OM5S.css",
@@ -33,9 +33,9 @@
    "sha256": "93d1816d7a6e73e9885afbb15cdbd8e00c54d09c7cada84fb4d0468caeb4115f"
   },
   {
-   "path": "assets/web-BEVtXJ-o.js",
+   "path": "assets/web-7eVOjfbk.js",
    "size": 842,
-   "sha256": "ea7ed79e15e43bee4a34498df060665e8f4a697b3c8c7db7cac3c729f6bac8ab"
+   "sha256": "fc020e30fca9ba37b4787911a47b6dc5fd8b0387caefc2384906c7acf50d713a"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "0700e230a1a65d434bc2a31bf292a48458e9e6f2e329597f92f16a177f66cc06"
+   "sha256": "6a9b12bc3ebdf645ff57ef3e7f1528958c776c5d3c02eb99a5324ced5b38b2fd"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30592,
-   "sha256": "8e013957d81dd28670153a32413be28705632ec3bcd76736c31e10785aeeac81"
+   "sha256": "95b5026a74fe7cb7cedb54e65baf23b2062a8f591902dcb388056370aa39c9a3"
   }
  ]
 }
