@@ -1,11 +1,11 @@
 {
- "version": "48d9d4273d248017",
+ "version": "25c411bd77f5022c",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-BaKl_tr1.js",
+   "path": "assets/browser-DDhK_-22.js",
    "size": 25776,
-   "sha256": "450424c474dc98bf951cd90d2286680e33d9c4d6c8eda5e996681dae7596971e"
+   "sha256": "8a6663a3d46ae01f9d4892eebb381c07a491086f2b6877045707a1bb74dd664d"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -13,9 +13,9 @@
    "sha256": "082b52910950a2729b24a723a5688fb9a6d461482d7076becf932b308244bfbe"
   },
   {
-   "path": "assets/esm-c655-w5b.js",
+   "path": "assets/esm-BOQSxyC1.js",
    "size": 328,
-   "sha256": "de340041d32a38da291f6bbda3237d8dfba5f45aeb38187b01ac26dfed05f705"
+   "sha256": "a36d0cf3562ac32a1ace5517178956d49d96018bf75d154c77fbf8f28ee48f25"
   },
   {
    "path": "assets/esm-CfVhJv_b.js",
@@ -28,14 +28,14 @@
    "sha256": "93d1816d7a6e73e9885afbb15cdbd8e00c54d09c7cada84fb4d0468caeb4115f"
   },
   {
-   "path": "assets/index-CyVxrSwT.js",
-   "size": 1806965,
-   "sha256": "68ec85761da9861227791e99015290141cdd85ecad46d7e7155a44fcbb3c48a4"
+   "path": "assets/index-rSVGggb0.js",
+   "size": 1806990,
+   "sha256": "59f0349146a549d0329d0a65fbc055a53a7c891ca058ea81a33c47483ecd4d01"
   },
   {
-   "path": "assets/web-DFvSJoDW.js",
+   "path": "assets/web-Bqg49on0.js",
    "size": 842,
-   "sha256": "3645b7aeaf6e0b079dcee618c291a49a236cfeb64641bd8cb7587f065fbbb01f"
+   "sha256": "d5c826a651572d8702b3dbc2602f767383edc893c6f66ab8772f0f600fbbc957"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "7fc87c33481c81bc6a144b105cd4181bb8f9155af9ce4bfab97a9381b203402c"
+   "sha256": "072a9a3b41202c6506c64c1e846d8e55836cd14d219da042a5bbefa12d913d27"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30592,
-   "sha256": "3799a25bb6d0c0c2c795f3f92a20f13b513316b3be8e050c169aaafa4fa5246a"
+   "sha256": "66ccff6ac8c98afabe4bf15cff540d2cd60062b73419132f33a98566594c06b3"
   }
  ]
 }
