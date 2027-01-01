@@ -1,11 +1,11 @@
 {
- "version": "218c08f6f4911080",
+ "version": "3f777ef66eed9aa6",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-Dp_47lwp.js",
+   "path": "assets/browser-BXY7e0DH.js",
    "size": 25776,
-   "sha256": "ab3c8ea4bd67e377244ca8615eae42294a7dab77e7aec58647fc5323c3c0be43"
+   "sha256": "727c6f889c763062e76b407fba534502a04c3db4ed888a9c059656bf87c05210"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-CnE0HHx3.js",
+   "path": "assets/esm-CZ9Rxr8u.js",
    "size": 328,
-   "sha256": "fab7a4089b186d83cd989ae55ee85e55fb366c35fefb0f23a02435f32d56b4b6"
+   "sha256": "af20ec0cd4dfdc8dda37a96ff7910a4c74a6a55499d5c30a63e90f65cf7dcfc7"
   },
   {
    "path": "assets/index-Cb91OM5S.css",
@@ -28,14 +28,14 @@
    "sha256": "93d1816d7a6e73e9885afbb15cdbd8e00c54d09c7cada84fb4d0468caeb4115f"
   },
   {
-   "path": "assets/index-CssWT2kg.js",
-   "size": 1806475,
-   "sha256": "b4fc2b2ffb305d93a199c69c1ec6ef40b668c127ac453dc7411abb732db8dbe4"
+   "path": "assets/index-DmYSdJqk.js",
+   "size": 1817395,
+   "sha256": "b91d4aa81c91f410d5cee91a21e4a398fcabec7767ec7dbef3fa22e0a4b6e643"
   },
   {
-   "path": "assets/web-w9Hu68xb.js",
+   "path": "assets/web-LBIR9tSR.js",
    "size": 842,
-   "sha256": "7883558c63c676599fd2a2c51a232d423a417a07d92c360a3f341e920df245fd"
+   "sha256": "47b8ae8fd03615281392b6af1224fafe261bf2f119e4bf960e4107c78cef8fc4"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "5007d12237e7e452c82517c2aa9c4c57aa05a8363f5e3f91bbbb1c30b2d07e00"
+   "sha256": "1fabf822f832bce4fe914957f8c5b1b77dbf836094eaf568b08d4ad11561f6b6"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30592,
-   "sha256": "6f9e25b7ecb71c227157d574facb5ea5e8f6f86b3a18c7923da4b364c93b22c5"
+   "sha256": "b1ba954da4b1e7d96e4d23d4825ce2fd71991ff3ff7fb7c152daa44d1c573793"
   }
  ]
 }
