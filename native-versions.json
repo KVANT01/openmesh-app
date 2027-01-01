@@ -6,10 +6,10 @@
     },
     "android": {
         "url": "https://github.com/KVANT01/openmesh-app/releases/download/android-latest/OpenMesh.apk",
-        "versionCode": 151,
-        "version": "1.0.151",
-        "sha256": "9fc1dcb38baa629d1a3b50b1b39951cb8aeb07a7d08bdada253cb539e95fefc4",
-        "size": 5514838,
-        "date": "2026-12-31"
+        "versionCode": 156,
+        "version": "1.0.156",
+        "sha256": "7d7a50541361bd3564e85138afd78253735999d0d095bbb83ca01434f197a7aa",
+        "size": 5518806,
+        "date": "2027-01-01"
     }
 }
