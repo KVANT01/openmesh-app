@@ -11,5 +11,14 @@
         "sha256": "7d7a50541361bd3564e85138afd78253735999d0d095bbb83ca01434f197a7aa",
         "size": 5518806,
         "date": "2027-01-01"
+    },
+    "android-oldkey": {
+        "url": "https://github.com/KVANT01/openmesh-app/releases/download/android-oldkey-v1.0.156/OpenMesh-1.0.156-old-key.apk",
+        "versionCode": 156,
+        "version": "1.0.156",
+        "sha256": "afbbaca97bf4919f372060b22c0be617ec745803a301202df6fcae653978fd9f",
+        "size": 5523642,
+        "date": "2027-01-01",
+        "certSha256": "102a9ca0dc45342b638bd6cdb5a7707ea4f3427adb7c4350c773a5c17e1e4945"
     }
 }
