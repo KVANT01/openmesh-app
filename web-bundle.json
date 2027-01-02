@@ -1,11 +1,11 @@
 {
- "version": "c9c8f1f876621fde",
+ "version": "e736b0aeb2727d65",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-DIR4yvhz.js",
+   "path": "assets/browser-Bid320V3.js",
    "size": 25776,
-   "sha256": "a109bad644a162bdbcc7df6a4a91943de88c7f0fde344d84e383f2904cdceb62"
+   "sha256": "40b616eeaf332d9205bae1bdea06ecc8b81e052836513e288ee4a723b36bb77c"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,14 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-DGlCWBPL.js",
+   "path": "assets/esm-CZs14IH8.js",
    "size": 328,
-   "sha256": "f5efdcb72fbef18c85c20c7601c283b1ca695f1903250e895d0e0d9945990fe4"
-  },
-  {
-   "path": "assets/index-BV-ZBLCK.js",
-   "size": 1826249,
-   "sha256": "b71cfd76a9fb3c7a7a00c43d3b38b00e563d063228d58cc2ed83edc010b5804e"
+   "sha256": "e98f3736120c921cc86e5c22a1735fcad58c649ba2998e3f9f530275da9b2a7b"
   },
   {
    "path": "assets/index-Cb91OM5S.css",
@@ -33,9 +28,14 @@
    "sha256": "93d1816d7a6e73e9885afbb15cdbd8e00c54d09c7cada84fb4d0468caeb4115f"
   },
   {
-   "path": "assets/web-5Tj-SL6-.js",
+   "path": "assets/index-DWcdOSfP.js",
+   "size": 1826561,
+   "sha256": "04cb94a114beb1f234ff050f25f9583f3c055ced4fa91cdb9f215381bdd38b52"
+  },
+  {
+   "path": "assets/web-BfpF9LR0.js",
    "size": 842,
-   "sha256": "f8ca2166822693a992bb5d7eff1817f6621487c2b36574f6faf05a16b2cf2165"
+   "sha256": "9a13c62e2d5ced6bdf1d9e72f453f8de91cdc8c4066450860f7c97d3091ec1e4"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "76d9fae974279c458661a3569fb9ad650fbb3a71ba8e1bb4e25fa4206af7ea45"
+   "sha256": "69956063d3f234371e254fc0cfdf971f7737526a682f3003f23bb159ea3f205b"
   },
   {
    "path": "manifest.webmanifest",
@@ -69,8 +69,8 @@
   },
   {
    "path": "sw.js",
-   "size": 30592,
-   "sha256": "127801bef18f87908c68141c242c0901bda037239001c2dedb0184811e18ed59"
+   "size": 30663,
+   "sha256": "dfd5bc08c5021aefb556fc4b763042e70eeb390e442419ce08b36992adf4857e"
   }
  ]
 }
