@@ -1,11 +1,11 @@
 {
- "version": "8a2cb5e535f346d9",
+ "version": "be59e9711f5ed796",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-BnXFpNWq.js",
+   "path": "assets/browser-PgQs3uHk.js",
    "size": 25776,
-   "sha256": "c566efd06a697d5f6df0d9339ee6bd7f7bb903b37bd213820bc44e3b32809680"
+   "sha256": "a0a8d22e9f8ecd84a3c7ea5199f26f9c25a434ac01f1dd7aa4263465608553f7"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-DQg8Q3xu.js",
+   "path": "assets/esm-XDtn1LA7.js",
    "size": 328,
-   "sha256": "30115131b695663364a089049f5ac3a6a53baf5a74472bd681c15590ecbbe060"
+   "sha256": "76c93ea7267f355284e1abe7116291a435fe53edab39972eb899a0473f9fed60"
   },
   {
    "path": "assets/index-Cb91OM5S.css",
@@ -28,14 +28,14 @@
    "sha256": "93d1816d7a6e73e9885afbb15cdbd8e00c54d09c7cada84fb4d0468caeb4115f"
   },
   {
-   "path": "assets/index-MriVX0Bo.js",
-   "size": 1826537,
-   "sha256": "82b10fe58e98381f002ddc5b7e058448936abd7fc028730ed22ba9f4067c6542"
+   "path": "assets/index-CPig0o_g.js",
+   "size": 1826700,
+   "sha256": "bcdf232a2290aed0d85f740dadadd1d29b36914828e1f65d6ea1e5ecffe93ed5"
   },
   {
-   "path": "assets/web-Dbe5T7Jm.js",
+   "path": "assets/web-Dgf58_wJ.js",
    "size": 842,
-   "sha256": "67f149a7692e568ad41314b5ccf5fc1e4c1ef0a6f23e30755f59887bc1cbded0"
+   "sha256": "eab39bbb136d2dfa8bc497e6fac61ea898fec28e4d1ce3b94645480ec0228195"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "46122c1d7a2c90ad86752528d8c3cb1dc9e216eb9ad82b280627de75ea2e5c0b"
+   "sha256": "ced1ba2d0f573da8076128a2fdd35dc9d54079202353e76abe42456b5c3d9e16"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30663,
-   "sha256": "2b6f5cdfdc25ae53779d133b917ba7fc912e39ceeca3ce007e2c9d82b1547636"
+   "sha256": "0ff8b4e9f143fa8d7e7435c0290234ec99e5918fc09e71eb6de570d82cc97a4c"
   }
  ]
 }
