@@ -1,11 +1,11 @@
 {
- "version": "e736b0aeb2727d65",
+ "version": "8a2cb5e535f346d9",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-Bid320V3.js",
+   "path": "assets/browser-BnXFpNWq.js",
    "size": 25776,
-   "sha256": "40b616eeaf332d9205bae1bdea06ecc8b81e052836513e288ee4a723b36bb77c"
+   "sha256": "c566efd06a697d5f6df0d9339ee6bd7f7bb903b37bd213820bc44e3b32809680"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,9 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-CZs14IH8.js",
+   "path": "assets/esm-DQg8Q3xu.js",
    "size": 328,
-   "sha256": "e98f3736120c921cc86e5c22a1735fcad58c649ba2998e3f9f530275da9b2a7b"
+   "sha256": "30115131b695663364a089049f5ac3a6a53baf5a74472bd681c15590ecbbe060"
   },
   {
    "path": "assets/index-Cb91OM5S.css",
@@ -28,14 +28,14 @@
    "sha256": "93d1816d7a6e73e9885afbb15cdbd8e00c54d09c7cada84fb4d0468caeb4115f"
   },
   {
-   "path": "assets/index-DWcdOSfP.js",
-   "size": 1826561,
-   "sha256": "04cb94a114beb1f234ff050f25f9583f3c055ced4fa91cdb9f215381bdd38b52"
+   "path": "assets/index-MriVX0Bo.js",
+   "size": 1826537,
+   "sha256": "82b10fe58e98381f002ddc5b7e058448936abd7fc028730ed22ba9f4067c6542"
   },
   {
-   "path": "assets/web-BfpF9LR0.js",
+   "path": "assets/web-Dbe5T7Jm.js",
    "size": 842,
-   "sha256": "9a13c62e2d5ced6bdf1d9e72f453f8de91cdc8c4066450860f7c97d3091ec1e4"
+   "sha256": "67f149a7692e568ad41314b5ccf5fc1e4c1ef0a6f23e30755f59887bc1cbded0"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "69956063d3f234371e254fc0cfdf971f7737526a682f3003f23bb159ea3f205b"
+   "sha256": "46122c1d7a2c90ad86752528d8c3cb1dc9e216eb9ad82b280627de75ea2e5c0b"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30663,
-   "sha256": "dfd5bc08c5021aefb556fc4b763042e70eeb390e442419ce08b36992adf4857e"
+   "sha256": "2b6f5cdfdc25ae53779d133b917ba7fc912e39ceeca3ce007e2c9d82b1547636"
   }
  ]
 }
