@@ -1,11 +1,11 @@
 {
- "version": "7ba5540564eb9c03",
+ "version": "c9c8f1f876621fde",
  "minDesktop": "1.0.87",
  "files": [
   {
-   "path": "assets/browser-BU4EVVy4.js",
+   "path": "assets/browser-DIR4yvhz.js",
    "size": 25776,
-   "sha256": "799244dbdfa52b8e130361dbf8f790eb771bb00eea81ed2dfd42ee4cbb53e91a"
+   "sha256": "a109bad644a162bdbcc7df6a4a91943de88c7f0fde344d84e383f2904cdceb62"
   },
   {
    "path": "assets/esm-BhSJlKiW.js",
@@ -18,9 +18,14 @@
    "sha256": "a6a5d1b9478f67fa4e74e5a8f4ffc1ceb78a51e74464dc96d286863bb8a8bbe3"
   },
   {
-   "path": "assets/esm-DDfhTX8F.js",
+   "path": "assets/esm-DGlCWBPL.js",
    "size": 328,
-   "sha256": "cf92d7d05c7ee42c6f7a32bea2f4a5e4fcef099c7b7b7d30a1c6e8b8f09d3edc"
+   "sha256": "f5efdcb72fbef18c85c20c7601c283b1ca695f1903250e895d0e0d9945990fe4"
+  },
+  {
+   "path": "assets/index-BV-ZBLCK.js",
+   "size": 1826249,
+   "sha256": "b71cfd76a9fb3c7a7a00c43d3b38b00e563d063228d58cc2ed83edc010b5804e"
   },
   {
    "path": "assets/index-Cb91OM5S.css",
@@ -28,14 +33,9 @@
    "sha256": "93d1816d7a6e73e9885afbb15cdbd8e00c54d09c7cada84fb4d0468caeb4115f"
   },
   {
-   "path": "assets/index-hQHDN8uV.js",
-   "size": 1819700,
-   "sha256": "47b14ed0804340ef5e94b26f5916ea5a10fcbbc94a42247e7037351fa8f4b876"
-  },
-  {
-   "path": "assets/web-Drw7fo7w.js",
+   "path": "assets/web-5Tj-SL6-.js",
    "size": 842,
-   "sha256": "3deb8746efebd7e8d0922b26c719fad40c20d5c4c49469b7ee666f7bcf29c4cd"
+   "sha256": "f8ca2166822693a992bb5d7eff1817f6621487c2b36574f6faf05a16b2cf2165"
   },
   {
    "path": "icon-180.png",
@@ -55,7 +55,7 @@
   {
    "path": "index.html",
    "size": 1153,
-   "sha256": "48c369c574433f9ac0d4e9377fe2279546eb21da7d99c367dd67cd5fff3a4648"
+   "sha256": "76d9fae974279c458661a3569fb9ad650fbb3a71ba8e1bb4e25fa4206af7ea45"
   },
   {
    "path": "manifest.webmanifest",
@@ -70,7 +70,7 @@
   {
    "path": "sw.js",
    "size": 30592,
-   "sha256": "f1c8da3cfd8b33ce1d9302c6b7c7a1a8a0c91148a860af6234156724dd5fc969"
+   "sha256": "127801bef18f87908c68141c242c0901bda037239001c2dedb0184811e18ed59"
   }
  ]
 }
